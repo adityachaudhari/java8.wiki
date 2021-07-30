@@ -2,7 +2,7 @@ Welcome to the java8 wiki!
 
 
 Q. what is functional interface ?
-![functional interfaces](https://drive.google.com/file/d/1HE5cFbNqPg_iQFkskPvvnMRrpfc-Yb_F/view?usp=sharing)
+![tt](https://drive.google.com/drive/u/0/folders/1LHSOAMLUIVSR_qPeubdYn98kw9XBR0ID)
 
 Q. what is stream ?
 Streams are JAVA API which helps manipulating collections of data in a declarative way( you express a query rather than a code).
