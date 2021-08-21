@@ -13,6 +13,9 @@ Advantages of stream usage
 3) parallelizable - streams can be processed in parallel transparently, without you having to write any multithreaded code.
 
 
+Q. Comparable vs comparator 
+Comparable is for natural sorting however comparator is for custom order sorting.
+Comparable interface has only one method compareTo and comparator has two methods.
 
 Q. behaviour parameterization 
 refer : [FilterApplesStrategy.java](https://github.com/adityachaudhari/java8/blob/master/Java8_understanding/src/com/java8/behaviourparameterization/FilterApplesStrategy.java)
