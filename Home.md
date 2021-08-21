@@ -12,6 +12,9 @@ Lambda expressions are similar like anonymous inner classes but it does not have
 Lambda expressions can be only used where functional interface is expected.
 Lambda expressions let us provide implementation of functional interface directly inline and treat whole expression as instance of a functional interface.
 
+Functional interfaces such as Comparator, Predicate, and Function have several default methods
+that can be used to combine lambda expressions.
+
 
 Q. what is stream ?
 Streams are JAVA API which helps manipulating collections of data in a declarative way( you express a query rather than a code).
