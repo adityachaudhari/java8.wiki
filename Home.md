@@ -2,6 +2,8 @@ Welcome to the java8 wiki!
 
 
 Q. what is functional interface ?
+Functional interfaces are interfaces which has only one abstract methods. marking it with @FunctionalInterface is not mandatory but if for custom functional interfaces we add this this will help throw relevant logging and errors.
+Below is the list of already available functional interfaces.
 ![Functional Interfaces](https://drive.google.com/uc?export=view&id=1HE5cFbNqPg_iQFkskPvvnMRrpfc-Yb_F)
 
 Q. what is stream ?
@@ -29,5 +31,6 @@ refer : [FilterApplesStrategy.java](https://github.com/adityachaudhari/java8/blo
 Q. What is lambda expression and when to use it?
 Lambda expressions are similar like anonymous inner classes but without method return type and method definition .
 This can be use in context of functional interfaces.
+lambdas are used to pass behavior to method instead simple argument.
 
 Q.  
