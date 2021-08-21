@@ -25,3 +25,9 @@ Q. Behavior parameterization .
 passing method means behavior as a parameter.
 Below example is to explain multiple behavior with one parameter only.
 refer : [FilterApplesStrategy.java](https://github.com/adityachaudhari/java8/blob/master/Java8_understanding/src/com/java8/behaviourparameterization/FilterApplesStrategy.java)
+
+Q. What is lambda expression and when to use it?
+Lambda expressions are similar like anonymous inner classes but without method return type and method definition .
+This can be use in context of functional interfaces.
+
+Q.  
