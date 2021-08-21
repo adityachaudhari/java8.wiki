@@ -6,6 +6,13 @@ Functional interfaces are interfaces which has only one abstract methods. markin
 Below is the list of already available functional interfaces.
 ![Functional Interfaces](https://drive.google.com/uc?export=view&id=1HE5cFbNqPg_iQFkskPvvnMRrpfc-Yb_F)
 
+
+Q. What is lambda expression and when to use it?
+Lambda expressions are similar like anonymous inner classes but it does not have name , but it has list of parameters, a body a return type also possible  list of exception it thrown.
+Lambda expressions can be only used where functional interface is expected.
+Lambda expressions let us provide implementation of functional interface directly inline and treat whole expression as instance of a functional interface.
+
+
 Q. what is stream ?
 Streams are JAVA API which helps manipulating collections of data in a declarative way( you express a query rather than a code).
 
@@ -28,10 +35,7 @@ passing method means behavior as a parameter.
 Below example is to explain multiple behavior with one parameter only.
 refer : [FilterApplesStrategy.java](https://github.com/adityachaudhari/java8/blob/master/Java8_understanding/src/com/java8/behaviourparameterization/FilterApplesStrategy.java)
 
-Q. What is lambda expression and when to use it?
-Lambda expressions are similar like anonymous inner classes but without method return type and method definition .
-This can be use in context of functional interfaces.
-lambdas are used to pass behavior to method instead simple argument.
+
 
 Q.  What is method reference ? 
 Method references let you reuse existing method definitions and pass them just like lambdas. In
