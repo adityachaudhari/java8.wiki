@@ -1,7 +1,7 @@
 Welcome to the java8 wiki!
 
 
-Q. what is functional interface ?
+**Q. what is functional interface ?**
 Functional interfaces are interfaces which has only one abstract methods. marking it with @FunctionalInterface is not mandatory but if for custom functional interfaces we add this this will help throw relevant logging and errors.
 Below is the list of already available functional interfaces.
 ![Functional Interfaces](https://drive.google.com/uc?export=view&id=1HE5cFbNqPg_iQFkskPvvnMRrpfc-Yb_F)
@@ -16,7 +16,7 @@ Functional interfaces such as Comparator, Predicate, and Function have several d
 that can be used to combine lambda expressions.
 
 
-Q. what is stream ?
+**Q. what is stream ?**
 Streams are JAVA API which helps manipulating collections of data in a declarative way( you express a query rather than a code).
 
 Advantages of stream usage 
@@ -25,7 +25,7 @@ Advantages of stream usage
 3) parallelizable - streams can be processed in parallel transparently, without you having to write any multithreaded code.
 
 
-Q. Comparable vs comparator 
+**Q. Comparable vs comparator **
 Comparable meant for default natural sorting however comparator meant for custom sorting order.
 Comparable present in java.lang package and Comparator present in java.util package.
 Comparable interface has only one method compareTo and comparator has two methods compare() and equals() method.
@@ -33,14 +33,14 @@ All wrapper and string class implements Comparable , predefined Collator and Rul
 
 
 
-Q. Behavior parameterization .
+**Q. Behavior parameterization .**
 passing method means behavior as a parameter.
 Below example is to explain multiple behavior with one parameter only.
 refer : [FilterApplesStrategy.java](https://github.com/adityachaudhari/java8/blob/master/Java8_understanding/src/com/java8/behaviourparameterization/FilterApplesStrategy.java)
 
 
 
-Q.  What is method reference ? 
+**Q.  What is method reference ? **
 Method references let you reuse existing method definitions and pass them just like lambdas. In
 some cases they appear more readable and feel more natural than using lambda expressions
 Before:
