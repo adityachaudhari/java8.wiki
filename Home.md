@@ -51,3 +51,6 @@ inventory.sort(comparing(Apple::getWeight));
 
 For example,
 The lambda expression (String s) -> s.toUpperCase() can be rewritten as String::toUpperCase.
+
+
+98
