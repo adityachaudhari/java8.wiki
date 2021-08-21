@@ -14,8 +14,12 @@ Advantages of stream usage
 
 
 Q. Comparable vs comparator 
-Comparable is for natural sorting however comparator is for custom order sorting.
-Comparable interface has only one method compareTo and comparator has two methods.
+Comparable meant for default natural sorting however comparator meant for custom sorting order.
+Comparable present in java.lang package and Comparator present in java.util package.
+Comparable interface has only one method compareTo and comparator has two methods compare() and equals() method.
+All wrapper and string class implements Comparable , predefined Collator and RuleBasedCollator in GUI.
+
+
 
 Q. behaviour parameterization 
 refer : [FilterApplesStrategy.java](https://github.com/adityachaudhari/java8/blob/master/Java8_understanding/src/com/java8/behaviourparameterization/FilterApplesStrategy.java)
