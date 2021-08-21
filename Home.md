@@ -33,4 +33,14 @@ Lambda expressions are similar like anonymous inner classes but without method r
 This can be use in context of functional interfaces.
 lambdas are used to pass behavior to method instead simple argument.
 
-Q.  
+Q.  What is method reference ? 
+Method references let you reuse existing method definitions and pass them just like lambdas. In
+some cases they appear more readable and feel more natural than using lambda expressions
+Before:
+inventory.sort((Apple a1, Apple a2)
+-> a1.getWeight().compareTo(a2.getWeight()));
+After (using a method reference and java.util.Comparator.comparing):
+inventory.sort(comparing(Apple::getWeight));
+
+For example,
+The lambda expression (String s) -> s.toUpperCase() can be rewritten as String::toUpperCase.
