@@ -21,5 +21,7 @@ All wrapper and string class implements Comparable , predefined Collator and Rul
 
 
 
-Q. behaviour parameterization 
+Q. Behavior parameterization .
+passing method means behavior as a parameter.
+Below example is to explain multiple behavior with one parameter only.
 refer : [FilterApplesStrategy.java](https://github.com/adityachaudhari/java8/blob/master/Java8_understanding/src/com/java8/behaviourparameterization/FilterApplesStrategy.java)
