@@ -17,10 +17,12 @@ that can be used to combine lambda expressions.
 
 
 **Q. what is stream ?**
-Streams are JAVA API which helps manipulating collections of data in a declarative way( you express a query rather than a code).
+Streams are JAVA API which helps manipulating collections of data in a declarative way (you express a query rather than a code).
+Stream is a sequence of elements from a source that supports data processing operations.
+Collections are about data streams are about computations.
 
 Advantages of stream usage 
-1) Declarative approach
+1) Declarative approach - concise and readable.
 2) Composable - greater flexibility
 3) parallelizable - streams can be processed in parallel transparently, without you having to write any multithreaded code.
 
