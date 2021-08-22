@@ -1,13 +1,13 @@
 Welcome to the java8 wiki!
 
 
-**Q. what is functional interface ?**
+### **Q. what is functional interface ?**
 Functional interfaces are interfaces which has only one abstract methods. marking it with @FunctionalInterface is not mandatory but if for custom functional interfaces we add this this will help throw relevant logging and errors.
 Below is the list of already available functional interfaces.
 ![Functional Interfaces](https://drive.google.com/uc?export=view&id=1HE5cFbNqPg_iQFkskPvvnMRrpfc-Yb_F)
 
 
-Q. What is lambda expression and when to use it?
+### Q. What is lambda expression and when to use it?
 Lambda expressions are similar like anonymous inner classes but it does not have name , but it has list of parameters, a body a return type also possible  list of exception it thrown.
 Lambda expressions can be only used where functional interface is expected.
 Lambda expressions let us provide implementation of functional interface directly inline and treat whole expression as instance of a functional interface.
@@ -16,7 +16,7 @@ Functional interfaces such as Comparator, Predicate, and Function have several d
 that can be used to combine lambda expressions.
 
 
-**Q. what is stream ?**
+### **Q. what is stream ?**
 Streams are JAVA API which helps manipulating collections of data in a declarative way (you express a query rather than a code).
 Stream is a sequence of elements from a source that supports data processing operations.
 Collections are about data streams are about computations.
@@ -27,7 +27,7 @@ Advantages of stream usage
 3) parallelizable - streams can be processed in parallel transparently, without you having to write any multithreaded code.
 
 
-**Q. Comparable vs comparator **
+### **Q. Comparable vs comparator **
 Comparable meant for default natural sorting however comparator meant for custom sorting order.
 Comparable present in java.lang package and Comparator present in java.util package.
 Comparable interface has only one method compareTo and comparator has two methods compare() and equals() method.
@@ -35,14 +35,14 @@ All wrapper and string class implements Comparable , predefined Collator and Rul
 
 
 
-**Q. Behavior parameterization .**
+### **Q. Behavior parameterization .**
 passing method means behavior as a parameter.
 Below example is to explain multiple behavior with one parameter only.
 refer : [FilterApplesStrategy.java](https://github.com/adityachaudhari/java8/blob/master/Java8_understanding/src/com/java8/behaviourparameterization/FilterApplesStrategy.java)
 
 
 
-**Q.  What is method reference ? **
+### **Q.  What is method reference ? **
 Method references let you reuse existing method definitions and pass them just like lambdas. In
 some cases they appear more readable and feel more natural than using lambda expressions
 Before:
@@ -55,4 +55,4 @@ For example,
 The lambda expression (String s) -> s.toUpperCase() can be rewritten as String::toUpperCase.
 
 
-98
+114
