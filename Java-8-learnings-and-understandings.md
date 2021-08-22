@@ -27,7 +27,7 @@ Advantages of stream usage
 3) parallelizable - streams can be processed in parallel transparently, without you having to write any multithreaded code.
 
 
-### **Q. Comparable vs comparator **
+### Q. Comparable vs comparator
 Comparable meant for default natural sorting however comparator meant for custom sorting order.
 Comparable present in java.lang package and Comparator present in java.util package.
 Comparable interface has only one method compareTo and comparator has two methods compare() and equals() method.
@@ -54,5 +54,10 @@ inventory.sort(comparing(Apple::getWeight));
 For example,
 The lambda expression (String s) -> s.toUpperCase() can be rewritten as String::toUpperCase.
 
+
+Q. Intermediate and terminate operation in streams.
+Intermediate operations such as filter or sorted return another stream as the return type however terminate operation produces result from a stream pipeline.
+Refer below table : 
+[Intermediate and terminate operations in streams](https://drive.google.com/uc?export=view&id=1HnlNoKn1SPf4qrpZhys_T1xDvd5Eo_ds)
 
 114
