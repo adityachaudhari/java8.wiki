@@ -55,10 +55,10 @@ For example,
 The lambda expression (String s) -> s.toUpperCase() can be rewritten as String::toUpperCase.
 
 
-Q. Intermediate and terminate operation in streams.
-Intermediate operations such as filter or sorted return another stream as the return type however terminate operation produces result from a stream pipeline.
+Q. Intermediate and terminal operation in streams.
+Intermediate operations such as filter or sorted return another stream as the return type however terminal operation produces result from a stream pipeline.
 Refer below table : 
-![intermediate and terminate operations in streams](https://drive.google.com/uc?export=view&id=1ZoWMRAkvem7hhK6VST28QSBJ65vNV3mp)
+![intermediate and terminal operations in streams](https://drive.google.com/uc?export=view&id=1ZoWMRAkvem7hhK6VST28QSBJ65vNV3mp)
 
 
 
