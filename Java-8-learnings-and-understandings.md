@@ -61,5 +61,14 @@ Refer below table :
 ![intermediate and terminal operations in streams](https://drive.google.com/uc?export=view&id=1ZoWMRAkvem7hhK6VST28QSBJ65vNV3mp)
 
 
+Q. What is Optional ?
+ITs present in java.util.optional. 
+Its a container class to represent the existence or absence of value.
+Optional is use to handle null pointers in java.
+Below are methods already available with Optional.
 
-114
+isPresent() returns true if Optional contains a value.
+ifPresent(Consumer<t>) 
+T get() returns value if present.
+T orElse(T other) returns the value if present. otherwise returns default value.
+
