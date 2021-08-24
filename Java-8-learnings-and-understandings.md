@@ -72,3 +72,11 @@ ifPresent(Consumer<t>)
 T get() returns value if present.
 T orElse(T other) returns the value if present. otherwise returns default value.
 
+Q. Understanding reduce ( stream().reduce(***) .
+using reduce, stream is reduces to a value. In functional paradigm its also called as fold.
+It has three methods in stream class
+Optional<T> reduce(BinaryOperator<T> var1);
+T reduce(T var1, BinaryOperator<T> var2);
+<U> U reduce(U var1, BiFunction<U, ? super T, U> var2, BinaryOperator<U> var3);
+
+
