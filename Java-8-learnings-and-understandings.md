@@ -77,8 +77,10 @@ T orElse(T other) returns the value if present. otherwise returns default value.
 when we use map() it applies function on each element of stream and create new stream with function applied values.
 Eg. list of string is converted to list of Integers where string length is integer no in transformed stream.
 while transforming each element use function in map and returns a single value .
-However what if function returns another stream ? map does not handle that . We need to use FlatMap() when function returns another stream instead single value.
+However what if function returns another stream, map does not handle that . 
+We need to use FlatMap() when function returns another stream instead single value.
 ******Actually flatMap us use to flatten the steam of stream to stream of values.******
+Map() is apply function and get value , flatMap is apply function and get another stream.
 
 
 
