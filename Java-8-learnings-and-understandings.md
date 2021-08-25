@@ -72,6 +72,17 @@ ifPresent(Consumer<t>)
 T get() returns value if present.
 T orElse(T other) returns the value if present. otherwise returns default value.
 
+
+### Q. Map and FlatMap difference ?
+when we use map() it applies function on each element of stream and create new stream with function applied values.
+Eg. list of string is converted to list of Integers where string length is integer no in transformed stream.
+while transforming each element use function in map and returns a single value .
+However what if function returns another stream ? map does not handle that . We need to use FlatMap() when function returns another stream instead single value.
+******Actually flatMap us use to flatten the steam of stream to stream of values.******
+
+
+
+
 Q. Understanding reduce ( stream().reduce(***) .
 using reduce, stream is reduces to a value. In functional paradigm its also called as fold.
 It has three methods in stream class
