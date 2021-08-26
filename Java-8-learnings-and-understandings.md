@@ -35,14 +35,14 @@ All wrapper and string class implements Comparable , predefined Collator and Rul
 
 
 
-### **Q. Behavior parameterization .**
+### ### Q. Behavior parameterization .
 passing method means behavior as a parameter.
 Below example is to explain multiple behavior with one parameter only.
 refer : [FilterApplesStrategy.java](https://github.com/adityachaudhari/java8/blob/master/Java8_understanding/src/com/java8/behaviourparameterization/FilterApplesStrategy.java)
 
 
 
-### **Q.  What is method reference ? **
+### ### Q.  What is method reference ?
 Method references let you reuse existing method definitions and pass them just like lambdas. In
 some cases they appear more readable and feel more natural than using lambda expressions
 Before:
@@ -55,13 +55,13 @@ For example,
 The lambda expression (String s) -> s.toUpperCase() can be rewritten as String::toUpperCase.
 
 
-Q. Intermediate and terminal operation in streams.
+### Q. Intermediate and terminal operation in streams.
 Intermediate operations such as filter or sorted return another stream as the return type however terminal operation produces result from a stream pipeline.
 Refer below table : 
 ![intermediate and terminal operations in streams](https://drive.google.com/uc?export=view&id=1ZoWMRAkvem7hhK6VST28QSBJ65vNV3mp)
 
 
-Q. What is Optional ?
+### Q. What is Optional ?
 ITs present in java.util.optional. 
 Its a container class to represent the existence or absence of value.
 Optional is use to handle null pointers in java.
@@ -85,7 +85,7 @@ Map() is apply function and get value , flatMap is apply function and get anothe
 
 
 
-Q. Understanding reduce ( stream().reduce(***) .
+### Q. Understanding reduce ( stream().reduce(***) .
 using reduce, stream is reduces to a value. In functional paradigm its also called as fold.
 It has three methods in stream class
 Optional<T> reduce(BinaryOperator<T> var1);
