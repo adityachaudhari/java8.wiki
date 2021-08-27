@@ -96,12 +96,12 @@ T reduce(T var1, BinaryOperator<T> var2);
 ### Q. Difference Collect and reduce ?
 using reduction using Collectors.reducing helps in mutable container and is more parallel-friendly then normal reduce function. (168 Pg) .
 
-### Q. what is collector, Collectors and Collect in java 8? TODO
+### Q. what is collector, Collectors and Collect in java 8? (ref pg 190)
 collect is an interface which accepts Collector and Collectors is final static class which provide multiple implementations of Collector as a static method in final class.
 Some examples of Collectors class : joining, maxBy, reducing, collectingAndThen, groupingBy, partitioningBy .
 The Collector interface consists of a set of methods that provide a blueprint for how to
 implement specific reduction operations (that is, collectors).
-**Basically Collectors is reduction operation implemented  using Collector interface We can create our own customize collector implementation as like Collectors.**
+**Basically Collectors is reduction operation implemented  using Collector interface We can create our own customize collector implementation as like Collectors.**  
 
 
 
