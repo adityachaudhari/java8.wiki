@@ -45,7 +45,8 @@ It's like strategy pattern.
 
 ### Q.  What is method reference ?
 Method references let you reuse existing method definitions and pass them just like lambdas. In
-some cases they appear more readable and feel more natural than using lambda expressions
+some cases they appear more readable and feel more natural than using lambda expressions.
+
 Before:
 inventory.sort((Apple a1, Apple a2)
 -> a1.getWeight().compareTo(a2.getWeight()));
