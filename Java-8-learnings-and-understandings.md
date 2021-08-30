@@ -19,7 +19,7 @@ that can be used to combine lambda expressions.
 ### **Q. what is stream ?**
 Streams are JAVA API which helps manipulating collections of data in a declarative way (you express a query rather than a code).
 Stream is a sequence of elements from a source that supports data processing operations.
-Collections are about data streams are about computations.
+Collections in java are about data and streams in java are about computations.
 
 Advantages of stream usage 
 1) Declarative approach - concise and readable.
@@ -31,14 +31,15 @@ Advantages of stream usage
 Comparable meant for default natural sorting however comparator meant for custom sorting order.
 Comparable present in java.lang package and Comparator present in java.util package.
 Comparable interface has only one method compareTo and comparator has two methods compare() and equals() method.
-All wrapper and string class implements Comparable , predefined Collator and RuleBasedCollator in GUI.
-
+All wrapper and string class implements Comparable , predefined Collator and RuleBasedCollator in GUI are implementation of Comparator in OOTB java.
+Refer code : com.java8.comparableand com.java8.comparator in this repo.
 
 
 ### Q. Behavior parameterization .
 passing method means behavior as a parameter.
 Below example is to explain multiple behavior with one parameter only.
 refer : [FilterApplesStrategy.java](https://github.com/adityachaudhari/java8/blob/master/Java8_understanding/src/com/java8/behaviourparameterization/FilterApplesStrategy.java)
+It's like strategy pattern. 
 
 
 
