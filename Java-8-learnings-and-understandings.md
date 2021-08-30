@@ -67,8 +67,8 @@ Refer below table :
 ITs present in java.util.optional. 
 Its a container class to represent the existence or absence of value.
 Optional is use to handle null pointers in java.
-Below are methods already available with Optional.
 
+Below are methods already available with Optional.
 isPresent() returns true if Optional contains a value.
 ifPresent(Consumer<t>) 
 T get() returns value if present.
