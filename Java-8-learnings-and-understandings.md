@@ -109,4 +109,8 @@ implement specific reduction operations (that is, collectors).
 **Basically Collectors is reduction operation implemented  using Collector interface We can create our own customize collector implementation as like Collectors.**  
 
 
+### Q. what is parallel stream ?
+Parallel stream is stream that splits its elements into multiple chunks, processing each chunk with a different thread.
+By doing this we can automatically partition the workload of a given operation on all the cores of your multicore processor and keep all of them equally busy.
+Parallel streams internally use the default ForkJoinPool .
 
