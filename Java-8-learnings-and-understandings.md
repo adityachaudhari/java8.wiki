@@ -114,3 +114,4 @@ Parallel stream is stream that splits its elements into multiple chunks, process
 By doing this we can automatically partition the workload of a given operation on all the cores of your multicore processor and keep all of them equally busy.
 Parallel streams internally use the default ForkJoinPool .
 
+Use parallel stream with caution remember below points before using parallel streams
