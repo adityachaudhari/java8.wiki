@@ -1,4 +1,4 @@
-Welcome to the java8 wiki!
+[design patterns using java 8](https://github.com/adityachaudhari/java8/tree/master/Java8_understanding/src/com/java8/designpatterns)Welcome to the java8 wiki!
 
 
 ### **Q. what is functional interface ?**
@@ -128,5 +128,5 @@ TODO ***********
 ### Design patterns using java 8
 
 1) Strategy pattern : This pattern common for representing families of algorithm and choose algorithm at runtime.
-
+[design patterns using java 8](https://github.com/adityachaudhari/java8/tree/master/Java8_understanding/src/com/java8/designpatterns)
 
