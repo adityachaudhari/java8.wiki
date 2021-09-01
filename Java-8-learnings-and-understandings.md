@@ -1,5 +1,3 @@
-[design patterns using java 8](https://github.com/adityachaudhari/java8/tree/master/Java8_understanding/src/com/java8/designpatterns)Welcome to the java8 wiki!
-
 
 ### **Q. what is functional interface ?**
 Functional interfaces are interfaces which has only one abstract methods. marking it with @FunctionalInterface is not mandatory but if for custom functional interfaces we add this this will help throw relevant logging and errors.
