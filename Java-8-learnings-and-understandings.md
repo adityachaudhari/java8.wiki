@@ -116,3 +116,13 @@ Parallel streams internally use the default ForkJoinPool .
 
 Use parallel stream with caution remember below points before using parallel streams.
 ![Stream source and decomposability](https://drive.google.com/uc?export=view&id=1FF1n9sOsObwZu1j-onJ-xR4NYHw-kFyU)
+
+**Q. Fork join framework what it is and where to use?**
+This framework is introduced in java 7 . In order to use parallel streaks efficiently its important to understand fork/join framework.
+
+The fork/join framework was designed to recursively split a parallelizable task into smaller tasks
+and then combine the results of each subtask to produce the overall result. It’s an
+implementation of the ExecutorService interface, which distributes those subtasks to worker
+threads in a thread pool, called ForkJoinPool
+
+
