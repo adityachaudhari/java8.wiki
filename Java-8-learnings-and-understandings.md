@@ -124,7 +124,7 @@ threads in a thread pool, called ForkJoinPool
 TODO ***********
 
 ### Design patterns using java 8
-
+For code examples refer : [design patterns using java 8](https://github.com/adityachaudhari/java8/tree/master/Java8_understanding/src/com/java8/designpatterns)
 1) Strategy pattern : This pattern common for representing families of algorithm and choose algorithm at runtime.
-[design patterns using java 8](https://github.com/adityachaudhari/java8/tree/master/Java8_understanding/src/com/java8/designpatterns)
+
 
