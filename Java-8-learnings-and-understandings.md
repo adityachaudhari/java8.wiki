@@ -123,12 +123,12 @@ implementation of the ExecutorService interface, which distributes those subtask
 threads in a thread pool, called ForkJoinPool   
 TODO ***********
 
-### Design patterns using java 8
+### Q. Design patterns using java 8
 For code examples refer : [design patterns using java 8](https://github.com/adityachaudhari/java8/tree/master/Java8_understanding/src/com/java8/designpatterns)
 1) Strategy pattern : This pattern common for representing families of algorithm and choose algorithm at runtime.
 
 
-### Why java has introduced default and static methods.
+### Q. Why java has introduced default and static methods.
 Interface are contract in java, Classes which are implementing the interfaces must implement all the methods declared in interface.
 But, think about the situation where one important method is introduced in any interface then all classes which are implementing it must provide implementation for this . Eg. List interface , in java 8 new methods in java 8. Imagine the irritation all the library developers face for changing all the implementation classes to incorporate this change.
 
@@ -137,13 +137,13 @@ Example : sort method in List interface , stream method, removeIf in Collection 
 
 The main users of default methods are library designers.
 
-### Difference in Abstract class and interfaces in java 8 ?
+### Q. Difference in Abstract class and interfaces in java 8 ?
 1) A class can only extend one abstract class
 2) abstract class can enforce common state through instance variables(fields) . An interface can't have instance variable.
 
 Multiple inheritance can also be achieve using default methods in interfaces.
 
-### Three resolution rules in java 8 .
+### Q. Three resolution rules in java 8 .
 With the multiple inheritance there comes a problem where a class which extends one class and multiple interfaces has common method name. To resolve and choose correct method java 8 has three resolution rules as below :
 1) Classes always win. A method declaration in the class or a superclass takes priority over any
 default method declaration.
@@ -154,6 +154,9 @@ explicitly select which default method implementation to use by overriding it an
 desired method explicitly.
 
 
+### Q. Use of optional in java 8 ?
+NullPointerException is common in java , however from java 8 there is better way to handle NullPointerException which is use of Optional class .
+java.util.Optional<T> is inspired by hascal and scala languages. Its a class which encapsulates an optional value.
 
 
 
