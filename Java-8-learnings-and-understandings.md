@@ -157,6 +157,18 @@ desired method explicitly.
 ### Q. Use of optional in java 8 ?
 NullPointerException is common in java , however from java 8 there is better way to handle NullPointerException which is use of Optional class .
 java.util.Optional<T> is inspired by hascal and scala languages. Its a class which encapsulates an optional value.
+Java 8 introduces the class java.util.Optional<T> to model the presence or absence of a value.
+We can create Optional objects with the static factory methods Optional.empty, Optional.of, and
+Optional.ofNullable
+
+The Optional class supports many methods such as map, flatMap, and filter, which are
+conceptually similar to the methods of a stream.
+Using Optional forces you to actively unwrap an optional to deal with the absence of a value; as a
+result, you protect your code against unintended null pointer exceptions.
+Using Optional can help you design better APIs in which, just by reading the signature of a method,
+users can tell whether to expect an optional value.
+
+
 
 Optional class methods : 
 ![Optional class methods](https://drive.google.com/uc?export=view&id=1Vnwts12VhtE0sG3Eo8uhCoCuqzUwVe4i)
