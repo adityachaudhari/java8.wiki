@@ -158,7 +158,8 @@ desired method explicitly.
 NullPointerException is common in java , however from java 8 there is better way to handle NullPointerException which is use of Optional class .
 java.util.Optional<T> is inspired by hascal and scala languages. Its a class which encapsulates an optional value.
 
-
+Optional class methods : 
+![Optional class methods](https://drive.google.com/uc?export=view&id=1Vnwts12VhtE0sG3Eo8uhCoCuqzUwVe4i)
 
 
 
