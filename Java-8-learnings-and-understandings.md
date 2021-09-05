@@ -179,5 +179,10 @@ Both Date and Calender classes are mutable class.
 DateFormat is not thread safe."
 
 From java 8 the **java.time** package includes many new classes to help you: LocalDate, LocalTime, LocalDateTime, Instant, Duration, and
-Period
+Period.
+Duration and Period are useful when we want to get different between the time, days or months.
+
+** Dealing with TimeZone.
+The new java.time.ZoneId class is the replacement for the old java.util.TimeZone class. Its immutable class which helps us to deal with complexity related to different time zones.
+
   
