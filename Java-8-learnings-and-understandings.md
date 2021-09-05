@@ -1,4 +1,6 @@
+### Why to use functional programming ? TODO  
 
+### imperative style vs declarative style difference TODO
 ### **Q. what is functional interface ?**
 Functional interfaces are interfaces which has only one abstract methods. marking it with @FunctionalInterface is not mandatory but if for custom functional interfaces we add this this will help throw relevant logging and errors.
 Below is the list of already available functional interfaces.
@@ -185,4 +187,8 @@ Duration and Period are useful when we want to get different between the time, d
 ** Dealing with TimeZone.
 The new java.time.ZoneId class is the replacement for the old java.util.TimeZone class. Its immutable class which helps us to deal with complexity related to different time zones.
 
-  
+
+TODOs 
+chp 14 codes
+chp 15 scala and java 8
+
