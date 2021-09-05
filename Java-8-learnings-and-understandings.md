@@ -167,10 +167,6 @@ Using Optional forces you to actively unwrap an optional to deal with the absenc
 result, you protect your code against unintended null pointer exceptions.
 Using Optional can help you design better APIs in which, just by reading the signature of a method,
 users can tell whether to expect an optional value.
-
-
-
-Optional class methods : 
 ![Optional class methods](https://drive.google.com/uc?export=view&id=1Vnwts12VhtE0sG3Eo8uhCoCuqzUwVe4i)
 
 
