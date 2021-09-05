@@ -170,5 +170,14 @@ users can tell whether to expect an optional value.
 ![Optional class methods](https://drive.google.com/uc?export=view&id=1Vnwts12VhtE0sG3Eo8uhCoCuqzUwVe4i)
 
 
+### Completable future ** async programming TODO chpt 11
 
+### New Date and Time API in java 8
+We need new API for date and time in java because existing Date and Calender API's has got multiple limitations. 
+Like Date date = new Date() returns something like Sun Sept 9 00:00:00 PST 2021. Here PST is the time zone of the JVM.
+Both Date and Calender classes are mutable class.
+DateFormat is not thread safe."
 
+From java 8 the **java.time** package includes many new classes to help you: LocalDate, LocalTime, LocalDateTime, Instant, Duration, and
+Period
+  
